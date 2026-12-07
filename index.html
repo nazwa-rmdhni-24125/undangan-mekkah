@@ -21,7 +21,10 @@
         <h1>Princess<br><span>Mekkah</span></h1>
         <p class="cover-subtitle">A Magical 6th Birthday</p>
         <div class="ornament">✧ ───── ❀ ───── ✧</div>
-        <p class="guest">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+        <p class="guest">
+  Kepada Yth.<br>
+  <span id="namaTamu">Bapak/Ibu/Saudara/i</span>
+</p>
         <button class="primary-btn" id="openInvitation">Buka Undangan <span>♡</span></button>
         <p class="tap-note">Sentuh tombol untuk membuka undangan</p>
       </div>
@@ -100,6 +103,16 @@
       </footer>
     </section>
   </main>
-  <script src="script.js"></script>
+<script src="script.js"></script>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const nama = params.get("to");
+
+  if (nama) {
+    document.getElementById("namaTamu").textContent = nama;
+  }
+</script>
+
 </body>
 </html>
